@@ -1,9 +1,9 @@
 # protein-dynamics-book-chapter
+
 Hands on exercises on protein dynamics using structural bioinformatics
+
 Author: Amrutha Keshavamurthy
 
-
-# Protein-dynamics-book-chapter
 
 This repository provides the companion materials for the book chapter “Deciphering Protein Dynamics from Experimentally Resolved Structures.”
 
